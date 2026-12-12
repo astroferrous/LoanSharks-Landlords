@@ -3,8 +3,8 @@
 @font-face { font-family: "RuneScape"; font-weight: 700; src: url("../assets/fonts/runescape-bold.ttf") format("truetype"); }
 
 :root {
-  --felt-deep: #071a12;
-  --felt: #0f3324;
+  --wood-deep: #140c06;
+  --wood: #3a2414;
   --panel: #2d261b;
   --panel-dark: #1f1a12;
   --edge: #5d4c32;
@@ -18,14 +18,17 @@
   --team: var(--gold);
 }
 * { box-sizing: border-box; }
-html { background: var(--felt-deep); }
+html { background: var(--wood-deep); }
 body {
   margin: 0; min-height: 100vh; color: var(--text);
   font: 400 19px/1.25 RuneScape, Verdana, sans-serif;
+  /* A dark oak tabletop: warm lamp light from above, plank seams, wood grain, then shade towards the bottom. */
   background:
-    radial-gradient(1200px 500px at 50% -120px, rgba(120, 210, 150, .22), transparent 70%),
-    repeating-linear-gradient(45deg, transparent 0 3px, rgba(0, 0, 0, .06) 3px 4px),
-    linear-gradient(180deg, var(--felt) 0%, var(--felt-deep) 75%);
+    radial-gradient(1100px 520px at 50% -140px, rgba(255, 196, 120, .24), transparent 70%),
+    repeating-linear-gradient(90deg, transparent 0 158px, rgba(0, 0, 0, .55) 158px 160px, rgba(255, 210, 160, .05) 160px 161px, transparent 161px 160px),
+    repeating-linear-gradient(90deg, rgba(0, 0, 0, .07) 0 2px, transparent 2px 9px, rgba(255, 220, 170, .03) 9px 11px, transparent 11px 23px),
+    repeating-linear-gradient(0deg, transparent 0 37px, rgba(0, 0, 0, .05) 37px 39px),
+    linear-gradient(180deg, var(--wood) 0%, #2a190d 45%, var(--wood-deep) 100%);
   background-attachment: fixed;
 }
 a { color: var(--gold); }

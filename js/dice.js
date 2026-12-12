@@ -149,7 +149,9 @@ function table() {
           ? (space.owner
               ? h('p', {}, norm(space.owner) === norm(data.team) ? 'You own this space.' : 'Owned by ' + space.owner + '.')
               : [h('p', { class: 'open-deed' }, 'Unclaimed! Complete this before you roll again to claim it:'), h('p', {}, h('b', {}, space.claim))])
-          : h('p', {}, space.claim)) : h('p', {}, 'Square ' + data.pos),
+          : h('p', {}, space.type === 'jail' && data.jail !== null && data.jail !== undefined
+              ? 'You\'re locked up. You leave when you roll doubles, on your third roll here, or with a Get out of jail free card.'
+              : space.claim)) : h('p', {}, 'Square ' + data.pos),
       cards.length ? h('p', {}, h('b', {}, 'Cards held: '), cards.join(', ')) : '',
       h('h2', {}, 'Your latest rolls'),
       data.rolls?.length
