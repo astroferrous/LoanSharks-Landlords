@@ -1,0 +1,41 @@
+Space,Name,Group,Type,Value,Claim,Upgrade,Icon
+0,Go,,go,0,Passing or landing on Go pays 1 bonus roll.,,Coins 10000
+1,Scurrius,Bronze,property,2,1 Scurrius' spine.,2 more Scurrius' spines.,Scurrius' spine
+2,Shark Card,,card,0,Draw a Shark Card.,,Shark
+3,Obor & Bryophyta,Bronze,property,2,A Hill giant club or Bryophyta's essence.,The other one.,Hill giant club
+4,Loan Shark Interest,,tax,4,Pay 4 points into the Grand Exchange pile.,,Coins 1000
+5,Wintertodt,Minigames,property,4,"Any Pyromancer piece, Warm gloves, Bruma torch, Tome of fire, Dragon axe or Phoenix.",2 more of the same list.,Bruma torch
+6,Barrows,Iron,property,2,Any Barrows equipment piece.,3 more Barrows pieces.,Dharok's helm
+7,Shark Card,,card,0,Draw a Shark Card.,,Shark
+8,Grotesque Guardians,Iron,property,2,"Granite gloves, Granite ring, Granite hammer, Black tourmaline core, Jar of stone or the pet.",2 more of the same list.,Granite ring
+9,Dagannoth Kings,Iron,property,2,"Any Berserker, Warrior, Seers or Archers ring, or a DK pet.",2 more rings.,Berserker ring
+10,Port Sarim Jail,,jail,0,Just visiting. Jailed teams leave on doubles or on their third roll.,,Jail key
+11,Zulrah,Steel,property,4,"Tanzanite fang, Magic fang, Serpentine visage, Uncut onyx, either mutagen, Jar of swamp or the pet.",2 more of the same list.,Tanzanite fang
+12,Abyssal Sire,Slayer,property,4,1 Unsired.,2 more Unsired.,Unsired
+13,Cerberus,Steel,property,4,"Primordial, Pegasian or Eternal crystal, Smouldering stone, Jar of souls or the pet.",2 more of the same list.,Primordial crystal
+14,Alchemical Hydra,Steel,property,4,"Any Hydra unique: eye, fang, heart, leather, tail, claw, Jar of chemicals or the pet.","A Hydra's claw, or 3 more uniques.",Hydra's claw
+15,Tempoross,Minigames,property,4,"Fish barrel, Tackle box, Big harpoonfish, Dragon harpoon, Tome of water or Tiny tempor.",1 more of the same list.,Tackle box
+16,Wilderness Bosses,Mithril,property,4,"Any unique from Callisto, Artio, Vet'ion, Calvar'ion, Venenatis or Spindel: a ring, claws, fangs, skull, Voidwaker piece or pet. Dragon pickaxe and Dragon 2h don't count.",A Voidwaker piece.,Voidwaker
+17,Shark Card,,card,0,Draw a Shark Card.,,Shark
+18,Revenants,Mithril,property,4,"A revenant weapon, Amulet of avarice, Ancient relic, Ancient effigy or Ancient medallion.",2 more of the same list.,Ancient relic
+19,Phantom Muspah,Mithril,property,4,1 Venator shard.,2 more Venator shards.,Venator shard
+20,Grand Exchange,,ge,0,Collect every point in the Grand Exchange pile.,,Grand Exchange icon
+21,God Wars Armour,Adamant,property,6,Any Bandos or Armadyl armour piece. A GWD pet counts.,2 more pieces.,Bandos chestplate
+22,Shark Card,,card,0,Draw a Shark Card.,,Shark
+23,God Wars Weapons,Adamant,property,6,"Zamorakian spear, Staff of the dead, Saradomin sword, Armadyl crossbow or any godsword hilt.",Any godsword hilt.,Saradomin sword
+24,The Nightmare,Adamant,property,6,"Any unique from The Nightmare or Phosani's: Inquisitor's piece, orb, Nightmare staff, Jar of dreams or the pet.",1 more of the same list.,Inquisitor's mace
+25,Guardians of the Rift,Minigames,property,4,"Abyssal needle, Abyssal lantern, Abyssal protector or any Abyssal dye.",1 more of the same list.,Abyssal needle
+26,Desert Treasure II,Rune,property,6,"Any vestige, Virtus piece or Soulreaper axe piece from Vardorvis, Duke, Leviathan or Whisperer.",2 more of the same list.,Virtus mask
+27,The Gauntlet,Rune,property,6,5 crystal armour or weapon seeds (Normal or Corrupted).,An Enhanced crystal weapon seed or the pet.,Crystal armour seed
+28,Kraken,Slayer,property,4,A Kraken tentacle or Trident of the seas.,The other one.,Kraken tentacle
+29,Fortis Colosseum,Rune,property,6,A Sunfire fanatic piece or an Echo crystal.,2 more of the same list or Tonalztics of ralos.,Sunfire fanatic helm
+30,Go to Jail,,gotojail,0,Go straight to Port Sarim Jail. Do not pass Go.,,Prison Pete
+31,Chambers of Xeric,Dragon,property,8,Any CoX purple.,"2 more purples, or a Twisted bow, Kodai insignia or Elder maul.",Dexterous prayer scroll
+32,Nex,Dragon,property,8,"Any Torva piece, Nihil horn, Zaryte vambraces, Ancient hilt or the pet.",1 more of the same list.,Torva full helm (damaged)
+33,Shark Card,,card,0,Draw a Shark Card.,,Shark
+34,Tombs of Amascut,Dragon,property,8,Any purple at 300+ invocation.,2 more purples or Tumeken's shadow.,Osmumten's fang
+35,Treasure Trails,Minigames,property,4,Complete a master clue scroll.,Complete 2 more master clues.,Clue scroll (master)
+36,Shark Card,,card,0,Draw a Shark Card.,,Shark
+37,Theatre of Blood,Third-age,property,10,Any ToB purple (Normal or Hard Mode).,2 more purples or a Scythe of vitur.,Avernic defender hilt
+38,Grand Exchange Tax,,tax,2,Pay 2 points into the Grand Exchange pile.,,Coins 100
+39,Doom of Mokhaiotl,Third-age,property,10,"Avernic treads, Eye of ayak, Mokhaiotl cloth or the pet.",1 more of the same list.,Avernic treads
