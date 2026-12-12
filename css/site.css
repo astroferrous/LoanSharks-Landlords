@@ -57,6 +57,12 @@ h1, h2, h3 { font-weight: 700; color: var(--gold); margin: 0; line-height: 1.05;
 
 main { width: min(1500px, calc(100% - 24px)); margin: 0 auto 40px; }
 
+/* Footer: centred, and pinned to the bottom of the window on short pages. */
+body { display: flex; flex-direction: column; }
+main { flex: 1 0 auto; }
+footer { text-align: center; color: #7d8a74; font-size: 15px; padding: 10px 12px 30px; }
+footer a { color: #a9b896; }
+
 /* ------------------------------------------------------------ panels */
 .panel {
   background: linear-gradient(180deg, #342c1f, var(--panel));
