@@ -45,7 +45,6 @@ function boardGrid(game) {
     if (!tokens.has(team.pos)) tokens.set(team.pos, []);
     tokens.get(team.pos).push(team);
   }
-  const last = game.log.filter(r => r.dice).at(-1);
   const grid = h('div', { class: 'monopoly' });
   for (const space of game.board) {
     const [row, col] = cellArea(space.index);
@@ -55,8 +54,9 @@ function boardGrid(game) {
     grid.append(h('button', {
       type: 'button',
       class: 'space ' + space.type + (corner ? ' corner' : '') + (owner ? ' owned' : '') + (space.index === selected ? ' selected' : '') +
-        (last && +last.to === space.index ? ' latest' : ''),
-      style: { 'grid-area': row + ' / ' + col, '--group': groupColour(space.group), ...(owner ? { '--team': owner.colour } : {}) },
+        (here.length ? ' here' : ''),
+      style: { 'grid-area': row + ' / ' + col, '--group': groupColour(space.group), ...(owner ? { '--team': owner.colour } : {}),
+        ...(here.length ? { '--here': here.length === 1 ? here[0].colour : '#fff6c9' } : {}) },
       title: space.name, 'aria-pressed': String(space.index === selected),
       onclick: () => { selected = selected === space.index ? null : space.index; render(); },
     },

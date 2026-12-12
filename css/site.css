@@ -246,9 +246,10 @@ button.link { font: inherit; color: var(--gold); background: none; border: 0; pa
 .space .tokens { position: absolute; left: 2px; bottom: 2px; display: flex; flex-wrap: wrap; gap: 2px; max-width: 70%; }
 .space .tokens i { width: clamp(8px, 1.2vw, 14px); aspect-ratio: 1; border-radius: 50%; background: var(--team); border: 2px solid #0b0906; box-shadow: 0 0 6px var(--team); }
 .space .tokens i.jailed { border-style: dashed; border-color: #fff; }
-.space.latest::after { content: ""; position: absolute; inset: 1px; border: 2px solid #fff6c9; animation: ping 1.6s ease-out infinite; pointer-events: none; }
-@keyframes ping { 0% { opacity: 1; } 100% { opacity: 0; } }
-@media (prefers-reduced-motion: reduce) { .space.latest::after { animation: none; } }
+/* Every space a team stands on pulses in that team's colour (cream when teams share it). */
+.space.here::after { content: ""; position: absolute; inset: 1px; border: 3px solid var(--here); box-shadow: inset 0 0 10px var(--here); animation: ping 1.6s ease-out infinite; pointer-events: none; }
+@keyframes ping { 0% { opacity: 1; } 100% { opacity: .15; } }
+@media (prefers-reduced-motion: reduce) { .space.here::after { animation: none; } }
 .centre {
   grid-area: 2 / 2 / 11 / 11; display: flex; flex-direction: column; align-items: center; gap: 10px; padding: 14px; overflow: auto;
   background: radial-gradient(circle at 50% 40%, #1d4a33, #0f2b1e 75%); text-align: center;
