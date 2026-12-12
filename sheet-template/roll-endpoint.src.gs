@@ -43,6 +43,7 @@ function reply(body) {
 }
 
 function handle(request) {
+  if (request.bot && typeof botRequest === 'function') return botRequest(SpreadsheetApp.getActive(), request);   // the Discord submissions bot
   const book = SpreadsheetApp.getActive();
   const team = teamFor(book, request.pass);
   if (!team) {
