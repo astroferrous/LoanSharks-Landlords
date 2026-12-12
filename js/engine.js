@@ -119,10 +119,10 @@ function resolveRoll(board, teams, log, team, dice, drawCard) {
       pile += space.value;
       notes.push('Paid ' + space.value + ' into the Grand Exchange pile.');
     } else if (space.type === 'ge') {
-      if (pile > 0) { row.points += pile; notes.push('Collected ' + pile + ' points from the Grand Exchange pile.'); pile = 0; }
+      if (pile > 0) { row.points += pile; notes.push('Collected ' + pile + (pile === 1 ? ' point' : ' points') + ' from the Grand Exchange pile.'); pile = 0; }
       else notes.push('The Grand Exchange pile is empty.');
     } else if (space.type === 'gotojail') goToJail();
-    else if (space.type === 'jail') notes.push('Just visiting.');
+    else if (space.type === 'jail') notes.push('Just visiting: only teams sent here are locked up.');
   }
   function playCard(id) {
     if (id === 'go') moveTo(find('go'));   // passing Go pays the bonus roll
